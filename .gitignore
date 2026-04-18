@@ -1,0 +1,36 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+
+# VS Code
+
+.vscode/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# Model files (optional: keep if small)
+
+# models/*.pkl
+
+# Outputs (optional)
+
+outputs/
+
+# Logs
+
+*.log
